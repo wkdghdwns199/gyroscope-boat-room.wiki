@@ -1,4 +1,4 @@
-<h1> 🦷 자이로스코프 멀미 방지 선실 </h1>
+<h1> 😌 자이로스코프 멀미 방지 선실 </h1>
     <ul>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/제작-배경#2024-제-1회-백경-해커톤"> 🦗 제작 배경</a> </li>
     </ul>
