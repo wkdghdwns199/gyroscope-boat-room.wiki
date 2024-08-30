@@ -1,11 +1,6 @@
-<h1> 🦷 Test1 </h1>
+<h1> 🦷 자이로스코프 멀미 방지 선실 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🦗 테스트1</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 테스트2</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🪖 테스트3</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🐜 테스트4</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌚 테스트5</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 테스트6</a> </li>
+        <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/제작-배경#2024-제-1회-백경-해커톤"> 🦗 제작 배경</a> </li>
     </ul>
 
 <h1> 🤡 Test2 </h1>
@@ -17,3 +12,5 @@
             <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
         </ul>
     </details>
+
+<a href="https://dmansp.tistory.com/70"> © 사이드바 원본 코드 </a>
