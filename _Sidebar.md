@@ -5,7 +5,7 @@
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/👋-제작-배경"> 🦗 제작 배경</a> </li>
     </ul>
     
- <h2>👋 소개 </h2>
+ <h2>🤝 회의 </h2>
     <ul>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-킥오프"> 🧠 킥오프</a> </li>
     </ul>
