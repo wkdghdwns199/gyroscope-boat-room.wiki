@@ -8,10 +8,11 @@
  <h2>🤝 회의 </h2>
     <ul>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-킥오프"> 🧠 킥오프</a> </li>
+        <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-계획서 제출 회의"> 📝 계획서 제출 회의</a> </li>
     </ul>
 
 
-        
+
 
 
 <a href="https://dmansp.tistory.com/70"> © 사이드바 원본 코드 </a>
