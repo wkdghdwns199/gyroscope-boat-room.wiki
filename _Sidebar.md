@@ -8,7 +8,7 @@
  <h2>🤝 회의 </h2>
     <ul>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-킥오프"> 🧠 킥오프</a> </li>
-        <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-계획서 제출 회의"> 📝 계획서 제출 회의</a> </li>
+        <li><a href="hhttps://github.com/wkdghdwns199/gyroscope-boat-room/wiki/📝-계획서-제출-회의"> 📝 계획서 제출 회의</a> </li>
     </ul>
 
 
