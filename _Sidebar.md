@@ -9,6 +9,8 @@
     <ul>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/🧠-킥오프"> 🧠 킥오프</a> </li>
         <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/📝-계획서-제출-회의"> 📝 계획서 제출 회의</a> </li>
+        <li><a href="https://github.com/wkdghdwns199/gyroscope-boat-room/wiki/✅-물품-구매-회의"> ✅ 물품 구매 회의</a> </li>
+
     </ul>
 
 
