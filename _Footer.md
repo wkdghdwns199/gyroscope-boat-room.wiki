@@ -1,1 +1,1 @@
-Created by Jane Hong Joon & Lee Je Hui
+Created by Jang Hong Joon & Lee Je Hui
